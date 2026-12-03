@@ -6,7 +6,7 @@
 | --- | --- |
 | ![light](docs/demo-light.gif) | ![dark](docs/demo-dark.gif) |
 
-完整录屏：[浅色](docs/demo-light.mp4) · [深色](docs/demo-dark.mp4)。录屏里的小螃蟹是在作者本机上用下文的脚本加上的，对话内容已打码。
+上图是 `chibi-library`，其余场景的录屏在下面各自的介绍里。完整录屏：[浅色](docs/demo-light.mp4) · [深色](docs/demo-dark.mp4)。录屏里的小螃蟹是在作者本机上用下文的脚本加上的，对话内容已打码。
 
 ## 场景
 
@@ -25,13 +25,25 @@ Clawd 是 Anthropic 的美术素材，本仓库**不附带**。安装时由脚�
 
 正常比例的 Claude 娘捧着一本书，站在暖色调的书房里。
 
+![reading-library](docs/demo-reading-library.gif)
+
+深色模式录屏，[完整 MP4](docs/demo-reading-library.mp4)。
+
 ### `sunflower-field` 向日葵花田
 
 小路穿过一望无际的向日葵花田，远处一棵孤树。浅色模式是黄昏；深色模式是夜晚，有月牙、星星和萤火虫。近处的向日葵随风摇摆。
 
+![sunflower-field](docs/demo-sunflower-field.gif)
+
+深色模式录屏，[完整 MP4](docs/demo-sunflower-field.mp4)。
+
 ### `datacenter` 机房
 
 两排黑色机柜夹着的走廊，金色描边，天花板上挂着线槽和管道。机柜上的风扇在转，指示灯一明一灭，浅色深色各一版。
+
+![datacenter](docs/demo-datacenter.gif)
+
+深色模式录屏，[完整 MP4](docs/demo-datacenter.mp4)。
 
 ## 安装
 
