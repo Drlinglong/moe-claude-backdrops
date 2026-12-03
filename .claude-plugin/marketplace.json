@@ -1,0 +1,14 @@
+{
+  "name": "claude-chibi-library",
+  "owner": {
+    "name": "Drlinglong"
+  },
+  "description": "A cosy library backdrop for the Claude desktop app, with a chibi Claude-chan",
+  "plugins": [
+    {
+      "name": "chibi-library",
+      "source": "./plugins/chibi-library",
+      "description": "Cosy library backdrop: a blinking, ribbon-swaying chibi Claude-chan in the corner, light and dark versions. Clawds optional (see INSTALL.md)."
+    }
+  ]
+}
