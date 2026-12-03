@@ -23,9 +23,9 @@ The full legal code is at https://creativecommons.org/licenses/by-nc-sa/4.0/lega
 
 - **Clawd** is Anthropic's character and pixel artwork. It is not included in this repository and is
   not licensed by it. `clawds/add_clawds.py` copies the sprites from the Claude desktop app already
-  installed on the user's own computer, for that user's own use. Do not redistribute a `scene.ts`
+  installed on the user's own computer, for that user's own use. Do not redistribute a scene file
   with the Clawds added.
-- `plugins/chibi-library/hooks/make-colors.js` comes from the Claude desktop app's mod kit and is
+- `plugins/moe-backdrops/hooks/make-colors.js` comes from the Claude desktop app's mod kit and is
   included unchanged as that kit instructs.
 - "Claude" and "Anthropic" are Anthropic's trademarks. This project is unofficial and not affiliated
   with Anthropic.

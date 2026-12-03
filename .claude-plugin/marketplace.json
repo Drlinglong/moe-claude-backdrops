@@ -1,14 +1,14 @@
 {
-  "name": "claude-chibi-library",
+  "name": "moe-claude-backdrops",
   "owner": {
     "name": "Drlinglong"
   },
-  "description": "A cosy library backdrop for the Claude desktop app, with a chibi Claude-chan",
+  "description": "Moe (anime-style) backdrop scenes for the Claude desktop app",
   "plugins": [
     {
-      "name": "chibi-library",
-      "source": "./plugins/chibi-library",
-      "description": "Cosy library backdrop: a blinking, ribbon-swaying chibi Claude-chan in the corner, light and dark versions. Clawds optional (see INSTALL.md)."
+      "name": "moe-backdrops",
+      "source": "./plugins/moe-backdrops",
+      "description": "Moe backdrop scenes: a cosy library with a blinking, ribbon-swaying chibi Claude-chan, light and dark. Clawds optional (see INSTALL.md). /moe switches scenes."
     }
   ]
 }

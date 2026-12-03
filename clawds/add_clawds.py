@@ -1,9 +1,9 @@
-"""Add the three Clawds to the chibi-library scene, using the Claude desktop app on THIS computer.
+"""Add the three Clawds to the chibi-library scene of moe-backdrops, using the Claude desktop app on THIS computer.
 
 The Clawd pixel animations are Anthropic's artwork, so this repository does not ship them. This
 script reads them from your own installed copy of the Claude desktop app (its app.asar), turns the
 frames into vector rectangles, choreographs them with CSS, and writes them into
-plugins/chibi-library/hooks/scene.ts in this folder. Nothing is downloaded and nothing leaves your
+plugins/moe-backdrops/hooks/scenes/chibi-library.ts in this folder. Nothing is downloaded and nothing leaves your
 machine. Python 3.8+ standard library only.
 
 usage:
@@ -17,8 +17,8 @@ import argparse, glob, json, os, re, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SCENE_TS = os.path.join(ROOT, 'plugins', 'chibi-library', 'hooks', 'scene.ts')
-BASE = os.path.join(HERE, 'scene-base.txt')  # the scene without Clawds, with three empty slots
+SCENE_TS = os.path.join(ROOT, 'plugins', 'moe-backdrops', 'hooks', 'scenes', 'chibi-library.ts')
+BASE = os.path.join(HERE, 'chibi-library-base.txt')  # the scene without Clawds, with three empty slots
 LIMIT = 110000  # the desktop app rejects scenes over 131,072 characters after it rewrites them
 FPS = 12
 
@@ -312,7 +312,7 @@ def main():
     scene = open(BASE, encoding='utf-8').read()
     for slot, body in (('<g id="clawd-room"/>', desk), ('<g id="clawd-shelf"/>', shelf), ('/*clawd-css*/', css)):
         if scene.count(slot) != 1:
-            raise SystemExit('scene-base.txt has no single %s slot' % slot)
+            raise SystemExit('chibi-library-base.txt has no single %s slot' % slot)
         scene = scene.replace(slot, '<g id="%s">%s</g>' % (slot[7:-3], body) if slot.startswith('<g') else body)
     if len(scene) > LIMIT:
         raise SystemExit('The scene came out at %d characters, over the safe limit %d; nothing written.' % (len(scene), LIMIT))

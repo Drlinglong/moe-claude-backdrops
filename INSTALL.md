@@ -18,7 +18,7 @@
 
 在桌面端 Code 标签页开一个会话，把下面整段发给 Claude：
 
-> 请帮我安装 chibi-library 背景主题，包括 Clawd 小螃蟹。按 https://github.com/Drlinglong/claude-chibi-library/blob/main/INSTALL.md 里 “Steps for Claude” 一节的步骤做，遇到需要装软件或停用其他插件的地方先问我。
+> 请帮我安装 moe-backdrops 背景主题，包括 Clawd 小螃蟹。按 https://github.com/Drlinglong/moe-claude-backdrops/blob/main/INSTALL.md 里 “Steps for Claude” 一节的步骤做，遇到需要装软件或停用其他插件的地方先问我。
 
 ### Steps for Claude
 
@@ -31,12 +31,12 @@ machine: don't commit it, upload it, or share it.
    only the standard library. If Python is missing, ask the user before installing it (Windows:
    `winget install Python.Python.3.12`; macOS: `brew install python` or python.org).
 2. **Get the repository** into a permanent folder the user agrees to, for example
-   `~/Documents/claude-mods/claude-chibi-library` (Windows: `%USERPROFILE%\Documents\claude-mods\claude-chibi-library`).
+   `~/Documents/claude-mods/moe-claude-backdrops` (Windows: `%USERPROFILE%\Documents\claude-mods\moe-claude-backdrops`).
    The plugin is loaded from this folder, so it must not be moved or deleted later.
-   Use `git clone https://github.com/Drlinglong/claude-chibi-library.git <folder>`, or without git,
-   download and unzip `https://github.com/Drlinglong/claude-chibi-library/archive/refs/heads/main.zip`.
+   Use `git clone https://github.com/Drlinglong/moe-claude-backdrops.git <folder>`, or without git,
+   download and unzip `https://github.com/Drlinglong/moe-claude-backdrops/archive/refs/heads/main.zip`.
    Read `clawds/add_clawds.py` before running it. It only reads the desktop app's `app.asar` and
-   writes `plugins/chibi-library/hooks/scene.ts` in this folder.
+   writes `plugins/moe-backdrops/hooks/scenes/chibi-library.ts` in this folder.
 3. **Add the Clawds.** In that folder run `python clawds/add_clawds.py --check`, then
    `python clawds/add_clawds.py`. It finds the app by itself on Windows (Store and installer
    versions) and macOS. If it can't, find the app's `app.asar` and pass `--asar <path>`.
@@ -51,7 +51,7 @@ machine: don't commit it, upload it, or share it.
 5. **Install** from the local folder:
    ```
    claude plugin marketplace add "<folder>"
-   claude plugin install chibi-library@claude-chibi-library
+   claude plugin install moe-backdrops@moe-claude-backdrops
    ```
    If the command-line `claude` reports that the plugin failed to load, it may be too old to know
    theme mods. Run `claude update`, or use the newer `claude` that ships with the desktop app, then
@@ -64,7 +64,7 @@ machine: don't commit it, upload it, or share it.
 
 ## B. 手动装，带小螃蟹
 
-1. 把仓库放到一个以后不会动的文件夹，比如 `文档\claude-mods\claude-chibi-library`。可以用 `git clone`，也可以下载 ZIP 解压。
+1. 把仓库放到一个以后不会动的文件夹，比如 `文档\claude-mods\moe-claude-backdrops`。可以用 `git clone`，也可以下载 ZIP 解压。
 2. 在这个文件夹里运行：
    ```powershell
    python clawds/add_clawds.py
@@ -72,20 +72,20 @@ machine: don't commit it, upload it, or share it.
    需要 Python 3.8 以上，不用另装任何库。脚本会自动找到你电脑上的 Claude 桌面端，从里面取出小螃蟹动画，写进插件。整个过程不联网，结果只留在你本机。
 3. 安装（把路径换成你的文件夹）：
    ```powershell
-   claude plugin marketplace add "C:\Users\你\Documents\claude-mods\claude-chibi-library"
+   claude plugin marketplace add "C:\Users\你\Documents\claude-mods\moe-claude-backdrops"
    ```
    ```powershell
-   claude plugin install chibi-library@claude-chibi-library
+   claude plugin install moe-backdrops@moe-claude-backdrops
    ```
 4. 从托盘图标彻底退出桌面端，再重新打开，新开一个会话。
 
 ## C. 只装场景，不带小螃蟹
 
 ```powershell
-claude plugin marketplace add Drlinglong/claude-chibi-library
+claude plugin marketplace add Drlinglong/moe-claude-backdrops
 ```
 ```powershell
-claude plugin install chibi-library@claude-chibi-library
+claude plugin install moe-backdrops@moe-claude-backdrops
 ```
 
 彻底退出桌面端，重开即可。以后想加小螃蟹，按 B 的步骤从本地文件夹重装。
@@ -96,17 +96,17 @@ claude plugin install chibi-library@claude-chibi-library
 
 - **装法 A、B**：在文件夹里运行 `git pull`，或者重新下载覆盖。然后再跑一次 `python clawds/add_clawds.py`，再运行：
   ```powershell
-  claude plugin marketplace update claude-chibi-library
+  claude plugin marketplace update moe-claude-backdrops
   ```
 - **装法 C**：只需运行上面这条 `marketplace update`。
 
 ## 卸载
 
 ```powershell
-claude plugin uninstall chibi-library@claude-chibi-library
+claude plugin uninstall moe-backdrops@moe-claude-backdrops
 ```
 ```powershell
-claude plugin marketplace remove claude-chibi-library
+claude plugin marketplace remove moe-claude-backdrops
 ```
 
 如果只想去掉小螃蟹，保留场景，运行 `python clawds/add_clawds.py --remove`。
