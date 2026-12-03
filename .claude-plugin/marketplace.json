@@ -8,7 +8,7 @@
     {
       "name": "moe-backdrops",
       "source": "./plugins/moe-backdrops",
-      "description": "Moe backdrop scenes: a cosy library with a blinking, ribbon-swaying chibi Claude-chan, light and dark. Clawds optional (see INSTALL.md). /moe switches scenes."
+      "description": "Moe backdrop scenes, light and dark: a cosy library with a blinking chibi Claude-chan (Clawds optional, see INSTALL.md), a reading room, a sunflower field and a data centre. /moe switches scenes."
     }
   ]
 }

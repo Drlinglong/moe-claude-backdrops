@@ -21,7 +21,17 @@
 
 Clawd 是 Anthropic 的美术素材，本仓库**不附带**。安装时由脚本从你自己电脑上的 Claude 桌面端里提取，见 [INSTALL.md](INSTALL.md)。
 
-*更多场景（正常比例的二次元插画）制作中。*
+### `reading-library` 读书的书房
+
+正常比例的 Claude 娘捧着一本书，站在暖色调的书房里。
+
+### `sunflower-field` 向日葵花田
+
+小路穿过一望无际的向日葵花田，远处一棵孤树。浅色模式是黄昏；深色模式是夜晚，有月牙、星星和萤火虫。近处的向日葵随风摇摆。
+
+### `datacenter` 机房
+
+两排黑色机柜夹着的走廊，金色描边，天花板上挂着线槽和管道。机柜上的风扇在转，指示灯一明一灭，浅色深色各一版。
 
 ## 安装
 
@@ -38,7 +48,8 @@ Clawd 是 Anthropic 的美术素材，本仓库**不附带**。安装时由脚�
 
 ## 特点
 
-- 纯矢量 SVG 加 CSS 动画，一个场景不到 6 万字符，不用图片，也不联网。
+- 纯矢量 SVG 加 CSS 动画，不用图片，也不联网。
+- 画得够轻：桌面端会给背景计时，画一帧太慢就把它定住不动。每个场景都按这个标准压过，被聊天栏虚化、被侧栏挡住的地方画得简单，露出来的地方画得细。
 - 按窗口比例分层钉住：人物钉在左下角，搁板钉在左上角，房间和书桌靠右。2K、4K、宽屏，开不开侧栏，都不会把谁挤出屏幕。
 - 系统开启“减少动态效果”时，画面会静止，静止时也是完整的一幅画。
 - 每一处摆动都绕着自己的支点转，被挡住的部分也画全了，所以甩开时底下不会露空。
@@ -49,7 +60,7 @@ Clawd 是 Anthropic 的美术素材，本仓库**不附带**。安装时由脚�
 - **本仓库的美术**（场景、Q 版头像 `art/chibi-head.svg`、演示录屏）是上述形象的衍生作品，同样以 **CC BY-NC-SA 4.0** 发布：须署名、不可商用、以相同方式共享。见 [LICENSE.md](LICENSE.md)。
 - **Clawd**：Anthropic 的素材，不在本仓库中，也不受上述许可约束。提取脚本只在你自己的电脑上读取你已安装的桌面端，提取结果也只留在你本机。请不要把加了 Clawd 的场景文件再公开分发。
 - `plugins/moe-backdrops/hooks/make-colors.js` 来自 Claude 桌面端的 mod 工具包，按其说明原样附带。
-- 制作：玲珑（Drlinglong）与 Claude；Q 版头像的分层矢量稿由 Codex（gpt-6.2-astra）手绘。
+- 制作：玲珑（Drlinglong）与 Claude；Q 版头像的分层矢量稿和花田、机房的背景由 Codex（gpt-6.2-astra）手绘。
 
 本项目与 Anthropic 无关，非官方。
 
@@ -58,6 +69,8 @@ Clawd 是 Anthropic 的美术素材，本仓库**不附带**。安装时由脚�
 ## English
 
 Moe (anime-style) backdrop scenes for the Claude desktop app (Code tab). It is one plugin with several scenes; `/moe` lists them and `/moe <scene>` switches. The choice is kept for new sessions.
+
+Scenes: **`chibi-library`**, **`reading-library`** (Claude-chan holding a book in a warm reading room), **`sunflower-field`** (a path through a sunflower field, sunset by day, moon and fireflies by night) and **`datacenter`** (an aisle of black server racks with gold trim, spinning fans and blinking lights). Each is light enough that the app's draw-time check never holds it still.
 
 The first scene, **`chibi-library`**, is a cosy library. A chibi Claude-chan in the corner blinks slowly while her hair, ribbons and tassel sway. Light mode shows day; dark mode shows night, with a moon and a lamp. Three pixel Clawds can be added too. They are Anthropic's artwork, so this repository doesn't ship them: a script copies them from the Claude desktop app installed on your own computer. See [INSTALL.md](INSTALL.md); the quickest way is to ask your Claude to follow it.
 

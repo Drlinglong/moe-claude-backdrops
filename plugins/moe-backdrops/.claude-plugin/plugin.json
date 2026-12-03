@@ -1,7 +1,7 @@
 {
   "name": "moe-backdrops",
-  "version": "1.0.0",
-  "description": "Moe (anime-style) backdrop scenes for the Claude desktop app, starting with a cosy library and a blinking chibi Claude-chan. /moe switches scenes.",
+  "version": "1.1.0",
+  "description": "Moe (anime-style) backdrop scenes for the Claude desktop app, a cosy library with a blinking chibi Claude-chan, a reading room, a sunflower field and a data centre. /moe switches scenes.",
   "license": "CC-BY-NC-SA-4.0",
   "author": {
     "name": "Drlinglong"

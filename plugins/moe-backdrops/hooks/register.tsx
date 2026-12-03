@@ -2,6 +2,9 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 import { SCENE as CHIBI_LIBRARY } from './scenes/chibi-library.ts'
+import { SCENE as READING_LIBRARY } from './scenes/reading-library.ts'
+import { SCENE as SUNFLOWER_FIELD } from './scenes/sunflower-field.ts'
+import { SCENE as DATACENTER } from './scenes/datacenter.ts'
 
 // Each scene is a backdrop of its own; /moe switches between them and the choice is kept across sessions.
 const SCENES: Record<string, { label: string; source: string; alt: string }> = {
@@ -10,6 +13,21 @@ const SCENES: Record<string, { label: string; source: string; alt: string }> = {
     source: CHIBI_LIBRARY,
     alt: 'A chibi girl with long orange hair, a flower ornament and a black-and-white ribbon, peeking in from the corner of a cosy room with an arched window and a bookshelf',
   },
+  'reading-library': {
+    label: 'Reading library',
+    source: READING_LIBRARY,
+    alt: 'A girl with long orange hair, a flower ornament and black and cream ribbons, standing in a cosy room holding a book in both hands',
+  },
+  'sunflower-field': {
+    label: 'Sunflower field',
+    source: SUNFLOWER_FIELD,
+    alt: 'A girl with long orange hair holding a book, standing by a path through a sunflower field with a lone tree, at sunset by day and under a crescent moon with fireflies by night',
+  },
+  datacenter: {
+    label: 'Data centre',
+    source: DATACENTER,
+    alt: 'A girl with long orange hair holding a book, standing in a data centre aisle between black server racks with gold trim, spinning fans and blinking indicator lights',
+  },
 }
 const DEFAULT = 'chibi-library'
 const STORE_KEY = 'scene'
@@ -17,7 +35,8 @@ const STORE_KEY = 'scene'
 // Warm cream by day; a lamp-lit glow by night. Shared by every scene for now.
 const { theme, problems } = makeColors({
   label: 'Moe backdrops',
-  roles: { accent: '#d9622b', danger: '#b3392f', success: '#4e7d3a', warning: '#a86f14', pro: '#7a4f94' },
+  // no accent: the app's own stays, so the usage bars don't read as a warning at a calm 3 %
+  roles: { danger: '#b3392f', success: '#4e7d3a', warning: '#a86f14', pro: '#7a4f94' },
   light: {
     gray: {
       anchors: {
