@@ -99,6 +99,17 @@ export const register: Register = on => {
     return next(e)
   })
 
+  // A session can start before the desktop or mobile app attaches. The theme
+  // still stands and draws once one does, so the "not drawn" line from
+  // session.start no longer holds: clear it.
+  on('session.attach', ($, e, next) => {
+    if (e.surface === 'desktop' || e.surface === 'mobile') {
+      $.ui.status(undefined)
+    }
+
+    return next(e)
+  })
+
   on('command.run', { command: 'moe' }, async ($, e) => {
     const kept = await $.store.get(STORE_KEY)
     const current = typeof kept === 'string' && kept in SCENES ? kept : DEFAULT
